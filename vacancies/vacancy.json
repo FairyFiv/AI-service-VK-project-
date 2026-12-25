@@ -1,0 +1,81 @@
+{
+  "id": "123456789",
+  "premium": false,
+  "name": "Python-разработчик (Backend)",
+  "department": null,
+  "has_test": false,
+  "response_letter_required": false,
+  "area": {
+    "id": "1",
+    "name": "Москва",
+    "url": "https://api.hh.ru/areas/1"
+  },
+  "salary": {
+    "from": 180000,
+    "to": 250000,
+    "currency": "RUR",
+    "gross": false
+  },
+  "type": {
+    "id": "open",
+    "name": "Открытая"
+  },
+  "address": {
+    "city": "Москва",
+    "street": "Тверская",
+    "building": "7",
+    "lat": 55.757,
+    "lng": 37.611,
+    "raw": "Москва, Тверская, 7",
+    "metro": {
+      "station_name": "Охотный Ряд",
+      "line_name": "Сокольническая",
+      "station_id": "1.1",
+      "line_id": "1"
+    }
+  },
+  "experience": {
+    "id": "between1And3",
+    "name": "От 1 года до 3 лет"
+  },
+  "schedule": {
+    "id": "fullDay",
+    "name": "Полный день"
+  },
+  "employment": {
+    "id": "full",
+    "name": "Полная занятость"
+  },
+  "description": "<p>Разработка backend-сервисов на Python: Django, FastAPI, PostgreSQL, Docker. Проектирование REST API, интеграции, тесты, CI/CD.</p>",
+  "skills": [
+    { "name": "Python" },
+    { "name": "Django" },
+    { "name": "FastAPI" },
+    { "name": "PostgreSQL" },
+    { "name": "Docker" }
+  ],
+  "alternate_url": "https://hh.ru/vacancy/123456789",
+  "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=123456789",
+  "employer": {
+    "id": "987654",
+    "name": "ООО Ромашка",
+    "url": "https://api.hh.ru/employers/987654",
+    "alternate_url": "https://hh.ru/employer/987654",
+    "logo_urls": null,
+    "trusted": true
+  },
+  "published_at": "2026-12-20T10:00:00+0300",
+  "archived": false,
+  "working_days": [],
+  "working_time_intervals": [],
+  "working_time_modes": [],
+  "accept_temporary": false,
+  "professional_roles": [
+    {
+      "id": "96",
+      "name": "Программист, разработчик"
+    }
+  ],
+  "contacts": null,
+  "vacancy_query": null
+}
