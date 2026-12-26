@@ -1,0 +1,135 @@
+{
+  "id": "104591844",
+  "premium": true,
+  "name": "Python Backend Developer (FastAPI / PostgreSQL / Kafka)",
+  "department": {
+    "id": "R_200",
+    "name": "Платформенная разработка"
+  },
+  "has_test": false,
+  "response_letter_required": true,
+  "area": {
+    "id": "2",
+    "name": "Санкт-Петербург",
+    "url": "https://api.hh.ru/areas/2"
+  },
+  "salary": {
+    "from": 250000,
+    "to": 350000,
+    "currency": "RUR",
+    "gross": false
+  },
+  "type": {
+    "id": "open",
+    "name": "Открытая"
+  },
+  "address": {
+    "city": "Санкт-Петербург",
+    "street": "Невский проспект",
+    "building": "28",
+    "lat": 59.9355,
+    "lng": 30.3255
+  },
+  "published_at": "2026-12-12T11:15:00+0300",
+  "created_at": "2026-12-12T11:15:00+0300",
+  "archived": false,
+  "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=104591844",
+  "alternate_url": "https://hh.ru/vacancy/104591844",
+  "employer": {
+    "id": "773412",
+    "name": "Клауд Сервис",
+    "url": "https://api.hh.ru/employers/773412",
+    "alternate_url": "https://hh.ru/employer/773412",
+    "trusted_by_habr": true,
+    "accredited_it_employer": true
+  },
+  "snippet": {
+    "requirement": "Python от 3 лет; FastAPI или Django/DRF; PostgreSQL, Redis; Docker, CI/CD; опыт с очередями (Kafka/RabbitMQ/Celery); понимание микросервисной архитектуры.",
+    "responsibility": "Разработка и поддержка микросервисов; проектирование REST/gRPC API; оптимизация производительности; code review; участие в архитектурных решениях."
+  },
+  "schedule": {
+    "id": "fullDay",
+    "name": "Полный день"
+  },
+  "working_days": [
+    { "id": "mon", "name": "Понедельник" },
+    { "id": "tue", "name": "Вторник" },
+    { "id": "wed", "name": "Среда" },
+    { "id": "thu", "name": "Четверг" },
+    { "id": "fri", "name": "Пятница" }
+  ],
+  "working_time_modes": [
+    { "id": "start_after_shift", "name": "Гибкий график" }
+  ],
+  "accept_temporary": false,
+  "professional_roles": [
+    { "id": "96", "name": "Программист, разработчик" }
+  ],
+  "description": "<p>Мы развиваем облачную платформу и ищем backend-разработчика на Python. Команда из 7 человек, микросервисы на FastAPI, Kubernetes, Kafka.</p><h3>Обязанности</h3><ul><li>Проектирование и разработка сервисов на FastAPI;</li><li>Работа с PostgreSQL, Redis, Kafka;</li><li>Покрытие кода тестами и участие в code review;</li><li>Настройка CI/CD и мониторинга.</li></ul>",
+  "key_skills": [
+    { "name": "Python" },
+    { "name": "FastAPI" },
+    { "name": "Django" },
+    { "name": "PostgreSQL" },
+    { "name": "Redis" },
+    { "name": "Apache Kafka" },
+    { "name": "RabbitMQ" },
+    { "name": "Celery" },
+    { "name": "Docker" },
+    { "name": "Kubernetes" },
+    { "name": "GitLab CI" },
+    { "name": "pytest" },
+    { "name": "SQLAlchemy" },
+    { "name": "gRPC" },
+    { "name": "Микросервисная архитектура" }
+  ],
+  "skills_detailed": {
+    "languages_and_frameworks": [
+      { "skill": "Python", "level": "advanced", "years": 5, "context": "async/await, типизация, оптимизация" },
+      { "skill": "FastAPI", "level": "advanced", "years": 3, "context": "Pydantic v2, dependency injection, OpenAPI" },
+      { "skill": "Django + DRF", "level": "intermediate", "years": 3, "context": "REST API, ORM, админка" },
+      { "skill": "SQLAlchemy", "level": "advanced", "years": 4, "context": "ORM + Core, Alembic-миграции" }
+    ],
+    "databases_and_messaging": [
+      { "skill": "PostgreSQL", "level": "advanced", "years": 5, "context": "Индексы, транзакции, партиционирование" },
+      { "skill": "Redis", "level": "advanced", "years": 4, "context": "Кеш, распределённые локи, pub/sub" },
+      { "skill": "Apache Kafka", "level": "intermediate", "years": 2.5, "context": "Продюсеры/консьюмеры, идемпотентность" },
+      { "skill": "RabbitMQ / Celery", "level": "intermediate", "years": 3, "context": "Фоновые задачи, ретраи, очереди" }
+    ],
+    "infrastructure_and_devops": [
+      { "skill": "Docker / Docker Compose", "level": "advanced", "years": 4, "context": "Сборка образов, multi-stage" },
+      { "skill": "Kubernetes", "level": "basic", "years": 1.5, "context": "Deployment, Service, ConfigMap" },
+      { "skill": "GitLab CI / GitHub Actions", "level": "intermediate", "years": 3, "context": "Пайплайны тестов, линтеров и деплоя" },
+      { "skill": "Linux / Bash", "level": "intermediate", "years": 5, "context": "Администрирование, скрипты" }
+    ],
+    "api_and_architecture": [
+      { "skill": "REST / OpenAPI", "level": "advanced", "years": 5, "context": "Проектирование контрактов" },
+      { "skill": "gRPC / Protobuf", "level": "intermediate", "years": 2, "context": "Межсервисное взаимодействие" },
+      { "skill": "OAuth2 / JWT", "level": "intermediate", "years": 3, "context": "Авторизация и аутентификация" },
+      { "skill": "Микросервисы", "level": "advanced", "years": 4, "context": "Проектирование и декомпозиция сервисов" }
+    ],
+    "quality_and_monitoring": [
+      { "skill": "pytest / pytest-asyncio", "level": "advanced", "years": 4, "context": "Unit и интеграционные тесты" },
+      { "skill": "mypy / ruff / black", "level": "advanced", "years": 3, "context": "Статический анализ и стиль" },
+      { "skill": "Prometheus / Grafana", "level": "intermediate", "years": 2, "context": "Метрики и дашборды" },
+      { "skill": "Sentry", "level": "intermediate", "years": 2, "context": "Отслеживание ошибок" }
+    ],
+    "soft_skills": [
+      { "skill": "Code review", "level": "advanced" },
+      { "skill": "Менторинг", "level": "intermediate" },
+      { "skill": "Оценка задач и декомпозиция", "level": "advanced" }
+    ]
+  },
+  "languages": [
+    { "id": "rus", "name": "Русский", "level": { "id": "l1", "name": "Родной" } },
+    { "id": "eng", "name": "Английский", "level": { "id": "l4", "name": "C1" } }
+  ],
+  "experience": {
+    "id": "between3And6",
+    "name": "От 3 до 6 лет"
+  },
+  "employment": {
+    "id": "full",
+    "name": "Полная занятость"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "id": "105158924",
+  "premium": false,
+  "name": "Корпоративный юрист / Юрисконсульт",
+  "department": {
+    "id": "R_806",
+    "name": "Юридический департамент"
+  },
+  "has_test": true,
+  "response_letter_required": false,
+  "area": {
+    "id": "1",
+    "name": "Москва",
+    "url": "https://api.hh.ru/areas/1"
+  },
+  "salary": {
+    "from": 200000,
+    "to": 300000,
+    "currency": "RUR",
+    "gross": true
+  },
+  "type": {
+    "id": "open",
+    "name": "Открытая"
+  },
+  "address": {
+    "city": "Москва",
+    "street": "Пресненская набережная",
+    "building": "8",
+    "lat": 55.7501,
+    "lng": 37.5392
+  },
+  "published_at": "2026-12-21T11:30:00+0300",
+  "created_at": "2026-12-21T11:30:00+0300",
+  "archived": false,
+  "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=105158924",
+  "alternate_url": "https://hh.ru/vacancy/105158924",
+  "employer": {
+    "id": "331870",
+    "name": "Инвестиционная группа «Капитал Инвест»",
+    "url": "https://api.hh.ru/employers/331870",
+    "alternate_url": "https://hh.ru/employer/331870",
+    "trusted_by_habr": true,
+    "accredited_it_employer": false
+  },
+  "snippet": {
+    "requirement": "Высшее юридическое образование; опыт корпоративного и договорного права от 3 лет; знание ГК РФ, ФЗ об ООО/АО; опыт судебной работы в арбитраже; английский для чтения контрактов.",
+    "responsibility": "Правовая экспертиза договоров и сделок; корпоративное сопровождение; представительство в судах; претензионная работа; due diligence."
+  },
+  "schedule": {
+    "id": "fullDay",
+    "name": "Полный день"
+  },
+  "working_days": [
+    { "id": "mon", "name": "Понедельник" },
+    { "id": "tue", "name": "Вторник" },
+    { "id": "wed", "name": "Среда" },
+    { "id": "thu", "name": "Четверг" },
+    { "id": "fri", "name": "Пятница" }
+  ],
+  "working_time_modes": [
+    { "id": "start_after_shift", "name": "Полный рабочий день" }
+  ],
+  "accept_temporary": false,
+  "professional_roles": [
+    { "id": "145", "name": "Юрист" }
+  ],
+  "description": "<p>В связи с ростом сделок M&A и инвестиционного портфеля требуется корпоративный юрист в команду из 5 человек.</p><h3>Обязанности</h3><ul><li>Правовая экспертиза договоров, соглашений и корпоративных документов;</li><li>Подготовка протоколов, решений участников, изменений в устав;</li><li>Сопровождение сделок и due diligence;</li><li>Претензионно-исковая работа, представительство в арбитражных судах;</li><li>Консультирование бизнес-подразделений по правовым рискам.</li></ul>",
+  "key_skills": [
+    { "name": "Корпоративное право" },
+    { "name": "Договорное право" },
+    { "name": "Арбитражный процесс" },
+    { "name": "Due Diligence" },
+    { "name": "ЕГРЮЛ" },
+    { "name": "КонсультантПлюс" },
+    { "name": "Гарант" },
+    { "name": "Претензионная работа" },
+    { "name": "Комплаенс" },
+    { "name": "M&A (базово)" }
+  ],
+  "skills_detailed": {
+    "corporate_and_contract": [
+      { "skill": "Корпоративное право", "level": "advanced", "years": 5, "context": "ООО/АО, сделки с долями, уставы" },
+      { "skill": "Договорное право", "level": "advanced", "years": 5, "context": "Поставка, подряд, инвестиционные соглашения" },
+      { "skill": "M&A и сделки", "level": "intermediate", "years": 3, "context": "Сопровождение покупки долей, SPA/SPA-like" },
+      { "skill": "Due Diligence", "level": "intermediate", "years": 2, "context": "Правовая проверка контрагентов" }
+    ],
+    "litigation_and_compliance": [
+      { "skill": "Арбитражный процесс", "level": "advanced", "years": 4, "context": "Иски, отзывы, апелляции" },
+      { "skill": "Претензионная работа", "level": "advanced", "years": 4, "context": "Досудебное урегулирование" },
+      { "skill": "Комплаенс и антимонопольное право", "level": "intermediate", "years": 2, "context": "Проверка на ФАС-риски" },
+      { "skill": "Банкротство", "level": "basic", "years": 2, "context": "Включение в реестр требований" }
+    ],
+    "tools_and_documentation": [
+      { "skill": "КонсультантПлюс / Гарант", "level": "advanced", "years": 5, "context": "Поиск актуальной практики" },
+      { "skill": "ЭДО и СЭД", "level": "intermediate", "years": 3, "context": "Docflow, Диадок" },
+      { "skill": "Английский для контрактов", "level": "intermediate", "years": 3, "context": "Чтение и правка международных договоров" }
+    ],
+    "soft_skills": [
+      { "skill": "Деловая переписка", "level": "advanced" },
+      { "skill": "Переговоры", "level": "intermediate" },
+      { "skill": "Умение объяснять сложное просто", "level": "advanced" }
+    ]
+  },
+  "languages": [
+    { "id": "rus", "name": "Русский", "level": { "id": "l1", "name": "Родной" } },
+    { "id": "eng", "name": "Английский", "level": { "id": "l3", "name": "B2" } }
+  ],
+  "experience": {
+    "id": "between3And6",
+    "name": "От 3 до 6 лет"
+  },
+  "employment": {
+    "id": "full",
+    "name": "Полная занятость"
+  }
+}

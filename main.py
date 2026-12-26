@@ -15,10 +15,10 @@ def normalize(text):
     
 
     
-with open("candidates/cv.txt", "r", encoding="utf-8") as f:
+with open("candidates/cv_01.txt", "r", encoding="utf-8") as f:
     cv_text = f.read()
 
-with open("vacancies/vacancy.json","r", encoding="utf-8") as f:
+with open("vacancies/vacancy_01.json","r", encoding="utf-8") as f:
     vacancy = json.load(f)
 
 skills = vacancy.get("skills", [])

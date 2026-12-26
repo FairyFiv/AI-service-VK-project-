@@ -1,0 +1,118 @@
+{
+  "id": "105128740",
+  "premium": false,
+  "name": "Специалист по внешнеэкономической деятельности (ВЭД)",
+  "department": {
+    "id": "R_503",
+    "name": "Отдел внешних связей и логистики"
+  },
+  "has_test": true,
+  "response_letter_required": false,
+  "area": {
+    "id": "22",
+    "name": "Владивосток",
+    "url": "https://api.hh.ru/areas/22"
+  },
+  "salary": {
+    "from": 150000,
+    "to": 220000,
+    "currency": "RUR",
+    "gross": false
+  },
+  "type": {
+    "id": "open",
+    "name": "Открытая"
+  },
+  "address": {
+    "city": "Владивосток",
+    "street": "Светланская",
+    "building": "72",
+    "lat": 43.1155,
+    "lng": 131.8855
+  },
+  "published_at": "2026-12-18T12:10:00+0300",
+  "created_at": "2026-12-18T12:10:00+0300",
+  "archived": false,
+  "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=105128740",
+  "alternate_url": "https://hh.ru/vacancy/105128740",
+  "employer": {
+    "id": "662019",
+    "name": "Логистический оператор «Тихоокеанский путь»",
+    "url": "https://api.hh.ru/employers/662019",
+    "alternate_url": "https://hh.ru/employer/662019",
+    "trusted_by_habr": false,
+    "accredited_it_employer": false
+  },
+  "snippet": {
+    "requirement": "Опыт в ВЭД от 2 лет; знание ТН ВЭД ЕАЭС и Инкотермс 2020; работа с таможенными брокерами; английский или китайский язык; 1С:ВЭД.",
+    "responsibility": "Подготовка и проверка внешнеторговых контрактов; декларирование и взаимодействие с таможней; контроль сроков поставок из Азии; валютный контроль."
+  },
+  "schedule": {
+    "id": "fullDay",
+    "name": "Полный день"
+  },
+  "working_days": [
+    { "id": "mon", "name": "Понедельник" },
+    { "id": "tue", "name": "Вторник" },
+    { "id": "wed", "name": "Среда" },
+    { "id": "thu", "name": "Четверг" },
+    { "id": "fri", "name": "Пятница" }
+  ],
+  "working_time_modes": [
+    { "id": "start_after_shift", "name": "Полный рабочий день" }
+  ],
+  "accept_temporary": false,
+  "professional_roles": [
+    { "id": "154", "name": "Специалист по ВЭД" },
+    { "id": "94", "name": "Логист" }
+  ],
+  "description": "<p>Обеспечиваем импорт промышленного оборудования и товаров народного потребления из Китая и Кореи. Ищем специалиста по ВЭД для ведения сделок «под ключ».</p><h3>Обязанности</h3><ul><li>Проверка контрактов, инвойсов, упаковочных листов;</li><li>Подготовка документов для таможенного оформления и подача ДТ;</li><li>Взаимодействие с таможенными представителями и перевозчиками;</li><li>Контроль валютных платежей и сроков поставки;</li><li>Расчёт логистического плеча и таможенных платежей.</li></ul>",
+  "key_skills": [
+    { "name": "ВЭД" },
+    { "name": "Таможенное оформление" },
+    { "name": "ТН ВЭД ЕАЭС" },
+    { "name": "Декларация на товары (ДТ)" },
+    { "name": "Инкотермс 2020" },
+    { "name": "Валютный контроль" },
+    { "name": "Транспортная логистика" },
+    { "name": "1С:Предприятие (УТ/ВЭД)" },
+    { "name": "Морские перевозки" },
+    { "name": "Страхование грузов" }
+  ],
+  "skills_detailed": {
+    "customs_and_legal": [
+      { "skill": "ТН ВЭД ЕАЭС", "level": "advanced", "years": 3, "context": "Классификация оборудования и товаров" },
+      { "skill": "Таможенное декларирование", "level": "advanced", "years": 3, "context": "Подготовка ДТ, работа с ЭД-2" },
+      { "skill": "Инкотермс 2020", "level": "advanced", "years": 3, "context": "FOB, CIF, EXW, DAP" },
+      { "skill": "Валютный контроль", "level": "intermediate", "years": 2, "context": "Паспорта сделок, репатриация валюты" }
+    ],
+    "logistics_operations": [
+      { "skill": "Морские перевозки", "level": "intermediate", "years": 3, "context": "FCL/LCL, порты Владивосток и Находка" },
+      { "skill": "Мультимодальная логистика", "level": "intermediate", "years": 2, "context": "Море + ЖД + авто" },
+      { "skill": "Складская логистика", "level": "basic", "years": 2, "context": "Временное хранение, СВХ" }
+    ],
+    "systems_and_documentation": [
+      { "skill": "1С:ВЭД / УТ", "level": "intermediate", "years": 3, "context": "Учёт контрактов и платежей" },
+      { "skill": "ЭДО и документооборот", "level": "advanced", "years": 3, "context": "Контракты, спецификации, акты" },
+      { "skill": "Excel", "level": "advanced", "years": 4, "context": "Расчёт таможенных платежей и логистики" }
+    ],
+    "soft_skills": [
+      { "skill": "Переговоры с брокерами", "level": "advanced" },
+      { "skill": "Внимательность к деталям", "level": "advanced" },
+      { "skill": "Работа в условиях сжатых сроков", "level": "advanced" }
+    ]
+  },
+  "languages": [
+    { "id": "rus", "name": "Русский", "level": { "id": "l1", "name": "Родной" } },
+    { "id": "eng", "name": "Английский", "level": { "id": "l3", "name": "B2" } },
+    { "id": "chi", "name": "Китайский", "level": { "id": "l2", "name": "A2–B1" } }
+  ],
+  "experience": {
+    "id": "between1And3",
+    "name": "От 1 года до 3 лет"
+  },
+  "employment": {
+    "id": "full",
+    "name": "Полная занятость"
+  }
+}

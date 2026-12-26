@@ -1,0 +1,127 @@
+{
+  "id": "104582731",
+  "premium": false,
+  "name": "Аналитик данных (Product / Python / SQL)",
+  "department": {
+    "id": "R_100",
+    "name": "Департамент продукта и аналитики"
+  },
+  "has_test": true,
+  "response_letter_required": false,
+  "area": {
+    "id": "1",
+    "name": "Москва",
+    "url": "https://api.hh.ru/areas/1"
+  },
+  "salary": {
+    "from": 180000,
+    "to": 250000,
+    "currency": "RUR",
+    "gross": false
+  },
+  "type": {
+    "id": "open",
+    "name": "Открытая"
+  },
+  "address": {
+    "city": "Москва",
+    "street": "Пресненская набережная",
+    "building": "12",
+    "lat": 55.749792,
+    "lng": 37.537667
+  },
+  "published_at": "2026-12-10T09:30:00+0300",
+  "created_at": "2026-12-10T09:30:00+0300",
+  "archived": false,
+  "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=104582731",
+  "alternate_url": "https://hh.ru/vacancy/104582731",
+  "employer": {
+    "id": "948271",
+    "name": "ФинТех Решения",
+    "url": "https://api.hh.ru/employers/948271",
+    "alternate_url": "https://hh.ru/employer/948271",
+    "trusted_by_habr": true,
+    "accredited_it_employer": true
+  },
+  "snippet": {
+    "requirement": "Опыт в аналитике данных от 2 лет; уверенный SQL (оконные функции, CTE); Python (pandas, numpy); понимание A/B-тестов и продуктовых метрик; Power BI или Superset.",
+    "responsibility": "Сбор требований к метрикам; построение и автоматизация отчётов; проведение A/B-экспериментов; поиск инсайтов и презентация результатов продукту."
+  },
+  "schedule": {
+    "id": "remote",
+    "name": "Удаленная работа"
+  },
+  "working_days": [
+    { "id": "mon", "name": "Понедельник" },
+    { "id": "tue", "name": "Вторник" },
+    { "id": "wed", "name": "Среда" },
+    { "id": "thu", "name": "Четверг" },
+    { "id": "fri", "name": "Пятница" }
+  ],
+  "working_time_modes": [
+    { "id": "start_after_shift", "name": "Сменный график" }
+  ],
+  "accept_temporary": false,
+  "professional_roles": [
+    { "id": "10", "name": "Аналитик" },
+    { "id": "12", "name": "BI-аналитик" }
+  ],
+  "description": "<p>Ищем сильного аналитика данных в продуктовую команду. Вам предстоит работать с большими объёмами данных в ClickHouse и PostgreSQL, строить дашборды и влиять на продуктовые решения.</p><h3>Обязанности</h3><ul><li>Формировать и согласовывать продуктовые метрики;</li><li>Проводить A/B-тесты и интерпретировать результаты;</li><li>Разрабатывать ETL-пайплайны (Airflow, dbt);</li><li>Строить дашборды в Superset/Power BI.</li></ul>",
+  "key_skills": [
+    { "name": "SQL" },
+    { "name": "PostgreSQL" },
+    { "name": "ClickHouse" },
+    { "name": "Python" },
+    { "name": "pandas" },
+    { "name": "numpy" },
+    { "name": "Power BI" },
+    { "name": "Apache Superset" },
+    { "name": "A/B testing" },
+    { "name": "Airflow" },
+    { "name": "dbt" },
+    { "name": "Git" },
+    { "name": "Статистика" },
+    { "name": "Продуктовые метрики" },
+    { "name": "Docker" }
+  ],
+  "skills_detailed": {
+    "programming_and_query": [
+      { "skill": "SQL", "level": "advanced", "years": 4, "context": "Оконные функции, CTE, оптимизация запросов, PL/pgSQL" },
+      { "skill": "Python", "level": "intermediate", "years": 3, "context": "pandas, numpy, scipy, автоматизация отчётов" },
+      { "skill": "ClickHouse", "level": "intermediate", "years": 2, "context": "Аналитические витрины, агрегации на больших объёмах" },
+      { "skill": "PostgreSQL", "level": "advanced", "years": 4, "context": "Индексы, EXPLAIN ANALYZE, JSONB" }
+    ],
+    "bi_and_visualization": [
+      { "skill": "Power BI", "level": "advanced", "years": 3, "context": "DAX, Power Query, модели данных" },
+      { "skill": "Apache Superset", "level": "intermediate", "years": 2, "context": "Дашборды для продуктовых команд" },
+      { "skill": "Tableau", "level": "basic", "years": 1, "context": "Базовые визуализации" }
+    ],
+    "analytics_and_math": [
+      { "skill": "A/B testing", "level": "advanced", "years": 3, "context": "Дизайн тестов, расчёт мощности, t-test, bootstrap" },
+      { "skill": "Product metrics", "level": "advanced", "years": 3, "context": "Retention, LTV, CAC, ARPU, воронки" },
+      { "skill": "Statistics", "level": "intermediate", "years": 3, "context": "Проверка гипотез, доверительные интервалы" }
+    ],
+    "data_engineering": [
+      { "skill": "Airflow", "level": "intermediate", "years": 2, "context": "DAG, планирование ETL" },
+      { "skill": "dbt", "level": "intermediate", "years": 1.5, "context": "Модели, тесты, документация" },
+      { "skill": "Git", "level": "intermediate", "years": 3, "context": "Feature branch, code review" }
+    ],
+    "soft_skills": [
+      { "skill": "Коммуникация со стейкхолдерами", "level": "advanced" },
+      { "skill": "Презентация результатов", "level": "advanced" },
+      { "skill": "Работа в Agile/Scrum", "level": "intermediate" }
+    ]
+  },
+  "languages": [
+    { "id": "rus", "name": "Русский", "level": { "id": "l1", "name": "Родной" } },
+    { "id": "eng", "name": "Английский", "level": { "id": "l3", "name": "B2" } }
+  ],
+  "experience": {
+    "id": "between1And3",
+    "name": "От 1 года до 3 лет"
+  },
+  "employment": {
+    "id": "full",
+    "name": "Полная занятость"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "105169331",
+  "premium": false,
+  "name": "Методист образовательных программ (EdTech)",
+  "department": {
+    "id": "R_907",
+    "name": "Учебно-методический отдел"
+  },
+  "has_test": true,
+  "response_letter_required": false,
+  "area": {
+    "id": "2",
+    "name": "Санкт-Петербург",
+    "url": "https://api.hh.ru/areas/2"
+  },
+  "salary": {
+    "from": 130000,
+    "to": 190000,
+    "currency": "RUR",
+    "gross": false
+  },
+  "type": {
+    "id": "open",
+    "name": "Открытая"
+  },
+  "address": {
+    "city": "Санкт-Петербург",
+    "street": "Ленинский проспект",
+    "building": "160",
+    "lat": 59.8522,
+    "lng": 30.2684
+  },
+  "published_at": "2026-12-22T10:15:00+0300",
+  "created_at": "2026-12-22T10:15:00+0300",
+  "archived": false,
+  "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=105169331",
+  "alternate_url": "https://hh.ru/vacancy/105169331",
+  "employer": {
+    "id": "774901",
+    "name": "Образовательная платформа «Синергия Знаний»",
+    "url": "https://api.hh.ru/employers/774901",
+    "alternate_url": "https://hh.ru/employer/774901",
+    "trusted_by_habr": true,
+    "accredited_it_employer": true
+  },
+  "snippet": {
+    "requirement": "Опыт методической работы от 2 лет; знание педагогического дизайна и таксономии Блума; работа с LMS (Moodle/iSpring); умение писать сценарии уроков и ТЗ для видеопродакшна.",
+    "responsibility": "Проектирование онлайн-курсов; работа с экспертами; разработка тестов и практических заданий; контроль качества контента и обновление программ."
+  },
+  "schedule": {
+    "id": "remote",
+    "name": "Удаленная работа"
+  },
+  "working_days": [
+    { "id": "mon", "name": "Понедельник" },
+    { "id": "tue", "name": "Вторник" },
+    { "id": "wed", "name": "Среда" },
+    { "id": "thu", "name": "Четверг" },
+    { "id": "fri", "name": "Пятница" }
+  ],
+  "working_time_modes": [
+    { "id": "start_after_shift", "name": "Гибкий график" }
+  ],
+  "accept_temporary": false,
+  "professional_roles": [
+    { "id": "132", "name": "Методист" },
+    { "id": "110", "name": "Преподаватель" }
+  ],
+  "description": "<p>Развиваем направление онлайн-курсов по аналитике, финансам и soft skills. Ищем методиста, который превратит экспертные знания в понятную и увлекательную образовательную траекторию.</p><h3>Обязанности</h3><ul><li>Проектирование структуры курсов и модулей;</li><li>Интервьюирование экспертов и сбор материалов;</li><li>Написание сценариев видеоуроков и лонгридов;</li><li>Разработка тестов, кейсов и практических заданий;</li><li>Загрузка курса в LMS и контроль качества.</li></ul>",
+  "key_skills": [
+    { "name": "Педагогический дизайн" },
+    { "name": "Разработка учебных программ" },
+    { "name": "Таксономия Блума" },
+    { "name": "LMS Moodle / iSpring" },
+    { "name": "SCORM" },
+    { "name": "Сценарии вебинаров" },
+    { "name": "Оценка качества обучения" },
+    { "name": "Геймификация" },
+    { "name": "Работа с экспертами (SME)" },
+    { "name": "Редактура" }
+  ],
+  "skills_detailed": {
+    "instructional_design": [
+      { "skill": "Педагогический дизайн", "level": "advanced", "years": 4, "context": "Модели ADDIE, 4C/ID (базово)" },
+      { "skill": "Таксономия Блума", "level": "advanced", "years": 4, "context": "Формулировка целей и результатов обучения" },
+      { "skill": "Сценарии уроков и вебинаров", "level": "advanced", "years": 3, "context": "Сценарии для видеопродакшна и спикеров" },
+      { "skill": "Геймификация", "level": "intermediate", "years": 2, "context": "Баллы, бейджи, интерактивные тренажёры" }
+    ],
+    "content_and_assessment": [
+      { "skill": "Разработка тестов и кейсов", "level": "advanced", "years": 4, "context": "Валидные тесты, практические задания" },
+      { "skill": "Редактура и сторителлинг", "level": "advanced", "years": 3, "context": "Лонгриды, тексты для уроков" },
+      { "skill": "Оценка эффективности (Kirkpatrick)", "level": "intermediate", "years": 2, "context": "Опросы, NPS студентов, анализ результатов" }
+    ],
+    "platforms_and_tools": [
+      { "skill": "LMS Moodle / iSpring", "level": "intermediate", "years": 3, "context": "Загрузка курсов, настройка тестов" },
+      { "skill": "SCORM / xAPI", "level": "intermediate", "years": 2, "context": "Упаковка курсов для разных LMS" },
+      { "skill": "Excel / Google Sheets", "level": "intermediate", "years": 3, "context": "Учебные планы, матрицы компетенций" },
+      { "skill": "Miro / Figma (базово)", "level": "intermediate", "years": 2, "context": "Схемы курсов и прототипы экранов" }
+    ],
+    "soft_skills": [
+      { "skill": "Интервьюирование экспертов", "level": "advanced" },
+      { "skill": "Управление проектами", "level": "intermediate" },
+      { "skill": "Критическое мышление", "level": "advanced" }
+    ]
+  },
+  "languages": [
+    { "id": "rus", "name": "Русский", "level": { "id": "l1", "name": "Родной" } },
+    { "id": "eng", "name": "Английский", "level": { "id": "l2", "name": "B1" } }
+  ],
+  "experience": {
+    "id": "between1And3",
+    "name": "От 1 года до 3 лет"
+  },
+  "employment": {
+    "id": "full",
+    "name": "Полная занятость"
+  }
+}

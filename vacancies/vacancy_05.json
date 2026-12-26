@@ -1,0 +1,117 @@
+{
+  "id": "105114592",
+  "premium": true,
+  "name": "Врач-кардиолог (амбулаторный приём)",
+  "department": {
+    "id": "R_402",
+    "name": "Поликлиническое отделение"
+  },
+  "has_test": false,
+  "response_letter_required": false,
+  "area": {
+    "id": "4",
+    "name": "Новосибирск",
+    "url": "https://api.hh.ru/areas/4"
+  },
+  "salary": {
+    "from": 160000,
+    "to": 240000,
+    "currency": "RUR",
+    "gross": true
+  },
+  "type": {
+    "id": "open",
+    "name": "Открытая"
+  },
+  "address": {
+    "city": "Новосибирск",
+    "street": "Красный проспект",
+    "building": "101",
+    "lat": 55.0356,
+    "lng": 82.9213
+  },
+  "published_at": "2026-12-16T08:45:00+0300",
+  "created_at": "2026-12-16T08:45:00+0300",
+  "archived": false,
+  "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=105114592",
+  "alternate_url": "https://hh.ru/vacancy/105114592",
+  "employer": {
+    "id": "882140",
+    "name": "Медицинский центр «Сибирь Мед»",
+    "url": "https://api.hh.ru/employers/882140",
+    "alternate_url": "https://hh.ru/employer/882140",
+    "trusted_by_habr": false,
+    "accredited_it_employer": false
+  },
+  "snippet": {
+    "requirement": "Высшее медицинское образование, действующая аккредитация по специальности «Кардиология»; опыт амбулаторного приёма от 2 лет; умение читать ЭКГ, Холтер, СМАД.",
+    "responsibility": "Консультативный приём пациентов; интерпретация инструментальных исследований; назначение лечения и наблюдение; ведение документации в МИС."
+  },
+  "schedule": {
+    "id": "fullDay",
+    "name": "Полный день"
+  },
+  "working_days": [
+    { "id": "mon", "name": "Понедельник" },
+    { "id": "tue", "name": "Вторник" },
+    { "id": "wed", "name": "Среда" },
+    { "id": "thu", "name": "Четверг" },
+    { "id": "fri", "name": "Пятница" }
+  ],
+  "working_time_modes": [
+    { "id": "start_after_shift", "name": "Сменный график" }
+  ],
+  "accept_temporary": false,
+  "professional_roles": [
+    { "id": "115", "name": "Врач" }
+  ],
+  "description": "<p>В частный многопрофильный центр требуется врач-кардиолог на амбулаторный приём. Современное оборудование, поток пациентов 12–16 человек в смену.</p><h3>Обязанности</h3><ul><li>Ведение амбулаторного приёма и диспансерное наблюдение;</li><li>Расшифровка ЭКГ, Холтер-мониторирования, СМАД;</li><li>Интерпретация анализов и подготовка заключений;</li><li>Ведение электронной медкарты (МИС);</li><li>Консультации в рамках телемедицины (по желанию).</li></ul>",
+  "key_skills": [
+    { "name": "Кардиология" },
+    { "name": "ЭКГ" },
+    { "name": "Холтеровское мониторирование" },
+    { "name": "СМАД" },
+    { "name": "Эхокардиография" },
+    { "name": "Интерпретация анализов" },
+    { "name": "Неотложная помощь" },
+    { "name": "Ведение медицинской документации" },
+    { "name": "МИС / ЕМИАС" },
+    { "name": "Профилактика ССЗ" }
+  ],
+  "skills_detailed": {
+    "clinical_diagnostics": [
+      { "skill": "Расшифровка ЭКГ", "level": "advanced", "years": 6, "context": "Нарушения ритма, ишемия, блокады" },
+      { "skill": "Холтеровское мониторирование", "level": "advanced", "years": 4, "context": "Суточный анализ, поиск аритмий" },
+      { "skill": "СМАД", "level": "intermediate", "years": 4, "context": "Оценка профиля АД" },
+      { "skill": "Эхокардиография", "level": "intermediate", "years": 3, "context": "Базовая оценка ФВ и клапанов" },
+      { "skill": "Лабораторная диагностика", "level": "advanced", "years": 6, "context": "Липидограмма, тропонины, коагулограмма" }
+    ],
+    "therapy_and_care": [
+      { "skill": "Подбор гипотензивной терапии", "level": "advanced", "years": 6, "context": "Индивидуальный подбор схем" },
+      { "skill": "Ведение пациентов после ОКС", "level": "intermediate", "years": 3, "context": "Реабилитация и вторичная профилактика" },
+      { "skill": "Неотложная помощь", "level": "advanced", "years": 5, "context": "Купирование гипертонического криза, аритмий" }
+    ],
+    "documentation_and_systems": [
+      { "skill": "МИС / ЕМИАС", "level": "intermediate", "years": 3, "context": "Электронные карты, направления" },
+      { "skill": "Медицинская документация", "level": "advanced", "years": 6, "context": "Форма 025/у, выписки, справки" },
+      { "skill": "Телемедицина", "level": "basic", "years": 1, "context": "Онлайн-консультации" }
+    ],
+    "soft_skills": [
+      { "skill": "Коммуникация с пациентами", "level": "advanced" },
+      { "skill": "Эмпатия и деонтология", "level": "advanced" },
+      { "skill": "Работа в многопрофильной команде", "level": "intermediate" }
+    ]
+  },
+  "languages": [
+    { "id": "rus", "name": "Русский", "level": { "id": "l1", "name": "Родной" } },
+    { "id": "eng", "name": "Английский", "level": { "id": "l2", "name": "B1" } }
+  ],
+  "experience": {
+    "id": "between1And3",
+    "name": "От 1 года до 3 лет"
+  },
+  "employment": {
+    "id": "full",
+    "name": "Полная занятость"
+  }
+}

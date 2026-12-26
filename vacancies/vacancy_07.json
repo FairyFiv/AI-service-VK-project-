@@ -1,0 +1,117 @@
+{
+  "id": "105139882",
+  "premium": false,
+  "name": "HR Business Partner (гибрид)",
+  "department": {
+    "id": "R_604",
+    "name": "Дирекция по персоналу"
+  },
+  "has_test": false,
+  "response_letter_required": true,
+  "area": {
+    "id": "3",
+    "name": "Екатеринбург",
+    "url": "https://api.hh.ru/areas/3"
+  },
+  "salary": {
+    "from": 150000,
+    "to": 210000,
+    "currency": "RUR",
+    "gross": false
+  },
+  "type": {
+    "id": "open",
+    "name": "Открытая"
+  },
+  "address": {
+    "city": "Екатеринбург",
+    "street": "Бориса Ельцина",
+    "building": "3",
+    "lat": 56.8389,
+    "lng": 60.6057
+  },
+  "published_at": "2026-12-19T09:00:00+0300",
+  "created_at": "2026-12-19T09:00:00+0300",
+  "archived": false,
+  "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=105139882",
+  "alternate_url": "https://hh.ru/vacancy/105139882",
+  "employer": {
+    "id": "447120",
+    "name": "Производственный холдинг «Уралмаш Пром»",
+    "url": "https://api.hh.ru/employers/447120",
+    "alternate_url": "https://hh.ru/employer/447120",
+    "trusted_by_habr": true,
+    "accredited_it_employer": false
+  },
+  "snippet": {
+    "requirement": "Опыт HR BP или рекрутера от 3 лет; понимание полного цикла найма; навыки оценки персонала и HR-аналитики; знание ТК РФ.",
+    "responsibility": "Закрытие ключевых вакансий; адаптация и удержание сотрудников; работа с руководителями подразделений; участие в грейдировании."
+  },
+  "schedule": {
+    "id": "flexible",
+    "name": "Гибкий график"
+  },
+  "working_days": [
+    { "id": "mon", "name": "Понедельник" },
+    { "id": "tue", "name": "Вторник" },
+    { "id": "wed", "name": "Среда" },
+    { "id": "thu", "name": "Четверг" },
+    { "id": "fri", "name": "Пятница" }
+  ],
+  "working_time_modes": [
+    { "id": "start_after_shift", "name": "Гибкое начало дня" }
+  ],
+  "accept_temporary": false,
+  "professional_roles": [
+    { "id": "118", "name": "HR-менеджер" }
+  ],
+  "description": "<p>Ищем HR Business Partner для сопровождения инженерно-производственных подразделений (около 350 сотрудников).</p><h3>Обязанности</h3><ul><li>Подбор инженерных и управленческих кадров;</li><li>Онбординг и адаптация новых сотрудников;</li><li>Проведение ассессментов и оценок 360;</li><li>Работа с HR-метриками и отчётностью для бизнеса;</li><li>Поддержка руководителей в вопросах мотивации и конфликтов.</li></ul>",
+  "key_skills": [
+    { "name": "Рекрутмент" },
+    { "name": "Executive Search" },
+    { "name": "Онбординг" },
+    { "name": "Оценка персонала" },
+    { "name": "Ассессмент" },
+    { "name": "Грейдирование" },
+    { "name": "HR-аналитика" },
+    { "name": "ТК РФ" },
+    { "name": "Хантфлоу / HRIS" },
+    { "name": "Employer Branding" }
+  ],
+  "skills_detailed": {
+    "recruitment": [
+      { "skill": "Полный цикл подбора", "level": "advanced", "years": 5, "context": "От брифа до оффера, до 8–10 закрытий в месяц" },
+      { "skill": "Executive Search", "level": "intermediate", "years": 3, "context": "Закрытие руководителей направлений" },
+      { "skill": "Sourcing", "level": "advanced", "years": 5, "context": "Boolean, X-ray, работа с базами" }
+    ],
+    "people_management": [
+      { "skill": "Онбординг", "level": "advanced", "years": 4, "context": "Разработка программ адаптации" },
+      { "skill": "Оценка 360 / ассессмент", "level": "intermediate", "years": 3, "context": "Центры оценки, интервью по компетенциям" },
+      { "skill": "Грейдирование и KPI", "level": "intermediate", "years": 2, "context": "Матрицы компетенций" },
+      { "skill": "Конфликтология", "level": "intermediate", "years": 3, "context": "Медиация и разбор сложных кейсов" }
+    ],
+    "analytics_and_legal": [
+      { "skill": "HR-аналитика", "level": "intermediate", "years": 3, "context": "Текучесть, eNPS, воронка найма" },
+      { "skill": "ТК РФ", "level": "intermediate", "years": 3, "context": "Оформление, дисциплинарные вопросы" },
+      { "skill": "Хантфлоу / BambooHR", "level": "intermediate", "years": 3, "context": "Ведение вакансий и кандидатов" },
+      { "skill": "Excel / Google Sheets", "level": "advanced", "years": 4, "context": "Отчёты и дашборды по персоналу" }
+    ],
+    "soft_skills": [
+      { "skill": "Фасилитация встреч", "level": "intermediate" },
+      { "skill": "Партнёрство с бизнесом", "level": "advanced" },
+      { "skill": "Публичные выступления", "level": "intermediate" }
+    ]
+  },
+  "languages": [
+    { "id": "rus", "name": "Русский", "level": { "id": "l1", "name": "Родной" } },
+    { "id": "eng", "name": "Английский", "level": { "id": "l2", "name": "B1" } }
+  ],
+  "experience": {
+    "id": "between3And6",
+    "name": "От 3 до 6 лет"
+  },
+  "employment": {
+    "id": "full",
+    "name": "Полная занятость"
+  }
+}

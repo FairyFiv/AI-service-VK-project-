@@ -1,0 +1,118 @@
+{
+  "id": "105147613",
+  "premium": true,
+  "name": "Бренд-дизайнер / Арт-директор (удалённо)",
+  "department": {
+    "id": "R_705",
+    "name": "Креативный отдел"
+  },
+  "has_test": true,
+  "response_letter_required": true,
+  "area": {
+    "id": "1",
+    "name": "Москва",
+    "url": "https://api.hh.ru/areas/1"
+  },
+  "salary": {
+    "from": 180000,
+    "to": 260000,
+    "currency": "RUR",
+    "gross": false
+  },
+  "type": {
+    "id": "open",
+    "name": "Открытая"
+  },
+  "address": {
+    "city": "Москва",
+    "street": "Большая Новодмитровская",
+    "building": "36",
+    "lat": 55.8045,
+    "lng": 37.5862
+  },
+  "published_at": "2026-12-20T14:20:00+0300",
+  "created_at": "2026-12-20T14:20:00+0300",
+  "archived": false,
+  "apply_alternate_url": "https://hh.ru/applicant/vacancy_response?vacancyId=105147613",
+  "alternate_url": "https://hh.ru/vacancy/105147613",
+  "employer": {
+    "id": "991305",
+    "name": "Креативное агентство «Пиксель и Смысл»",
+    "url": "https://api.hh.ru/employers/991305",
+    "alternate_url": "https://hh.ru/employer/991305",
+    "trusted_by_habr": false,
+    "accredited_it_employer": true
+  },
+  "snippet": {
+    "requirement": "Портфолио с айдентикой и брендбуками; уверенная работа в Figma и Adobe CC; понимание типографики, композиции и предпечатной подготовки; опыт презентации концепций.",
+    "responsibility": "Разработка айдентики и логотипов; создание брендбуков; арт-дирекшн кампаний; подготовка макетов к печати и digital-размещению."
+  },
+  "schedule": {
+    "id": "remote",
+    "name": "Удаленная работа"
+  },
+  "working_days": [
+    { "id": "mon", "name": "Понедельник" },
+    { "id": "tue", "name": "Вторник" },
+    { "id": "wed", "name": "Среда" },
+    { "id": "thu", "name": "Четверг" },
+    { "id": "fri", "name": "Пятница" }
+  ],
+  "working_time_modes": [
+    { "id": "start_after_shift", "name": "Гибкий график" }
+  ],
+  "accept_temporary": false,
+  "professional_roles": [
+    { "id": "34", "name": "Дизайнер, художник" }
+  ],
+  "description": "<p>Ищем бренд-дизайнера с насмотренностью и чувством стиля для работы над айдентикой клиентов из ритейла, HoReCa и tech.</p><h3>Обязанности</h3><ul><li>Разработка визуальной айдентики, логотипов и брендбуков;</li><li>Создание мудбордов, концепций и презентаций для клиентов;</li><li>Арт-дирекшн рекламных кампаний и соцсетей;</li><li>Подготовка макетов к печати и digital-размещению;</li><li>Менторство младшего дизайнера.</li></ul>",
+  "key_skills": [
+    { "name": "Figma" },
+    { "name": "Adobe Illustrator" },
+    { "name": "Adobe Photoshop" },
+    { "name": "After Effects (базово)" },
+    { "name": "Айдентика" },
+    { "name": "Логотипы" },
+    { "name": "Брендбук" },
+    { "name": "Типографика" },
+    { "name": "Предпечатная подготовка" },
+    { "name": "Презентация концепций" }
+  ],
+  "skills_detailed": {
+    "visual_identity": [
+      { "skill": "Айдентика и логотипы", "level": "advanced", "years": 5, "context": "10+ реализованных брендов" },
+      { "skill": "Брендбуки и гайдлайны", "level": "advanced", "years": 4, "context": "Правила использования, tone of voice в визуале" },
+      { "skill": "Типографика", "level": "advanced", "years": 5, "context": "Подбор шрифтовых пар, кириллица/латиница" },
+      { "skill": "Колористика", "level": "advanced", "years": 5, "context": "Цветовые системы и контраст" }
+    ],
+    "software": [
+      { "skill": "Figma", "level": "advanced", "years": 4, "context": "Компоненты, автолейауты, прототипы" },
+      { "skill": "Illustrator", "level": "advanced", "years": 6, "context": "Вектор, иконки, логотипы" },
+      { "skill": "Photoshop", "level": "advanced", "years": 6, "context": "Ретушь, композиты" },
+      { "skill": "After Effects", "level": "basic", "years": 2, "context": "Простые анимации логотипов" },
+      { "skill": "InDesign", "level": "intermediate", "years": 3, "context": "Многостраничные макеты и брендбуки" }
+    ],
+    "production_and_presentation": [
+      { "skill": "Предпечатная подготовка", "level": "intermediate", "years": 4, "context": "CMYK, вылеты, работа с типографиями" },
+      { "skill": "Презентация концепций", "level": "advanced", "years": 3, "context": "Защита идей перед клиентом" },
+      { "skill": "Мудборды и сторителлинг", "level": "advanced", "years": 4, "context": "Формирование визуального нарратива" }
+    ],
+    "soft_skills": [
+      { "skill": "Креативное мышление", "level": "advanced" },
+      { "skill": "Арт-дирекшн", "level": "intermediate" },
+      { "skill": "Работа с правками", "level": "advanced" }
+    ]
+  },
+  "languages": [
+    { "id": "rus", "name": "Русский", "level": { "id": "l1", "name": "Родной" } },
+    { "id": "eng", "name": "Английский", "level": { "id": "l3", "name": "B2" } }
+  ],
+  "experience": {
+    "id": "between3And6",
+    "name": "От 3 до 6 лет"
+  },
+  "employment": {
+    "id": "full",
+    "name": "Полная занятость"
+  }
+}
