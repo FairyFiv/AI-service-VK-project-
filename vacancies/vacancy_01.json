@@ -52,6 +52,10 @@
     { "name": "Django" },
     { "name": "FastAPI" },
     { "name": "PostgreSQL" },
+    { "name": "Python" },
+    { "name": "Django" },
+    { "name": "FastAPI" },
+    { "name": "PostgreSQL" },
     { "name": "Docker" }
   ],
   "alternate_url": "https://hh.ru/vacancy/123456789",
